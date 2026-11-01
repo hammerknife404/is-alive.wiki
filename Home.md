@@ -19,7 +19,9 @@
 | [Subnet Calc](Subnet-Calc) | IPv4 and IPv6 subnet calculator: details, address check, split, ranges to CIDR |
 | [Results](Results) | Every finished run, with Filter and Export to CSV, JSON, Markdown or HTML |
 
-Every tab is laid out the same way: inputs on the toolbar, a status row with **Copy** and **Save…**, and a short explanation before the first run. **Ctrl+1 … Ctrl+9** and **Ctrl+0** switch tabs.
+Every tab is laid out the same way: inputs on the toolbar, a status row with **Copy** and **Save…**, and a short explanation before the first run. **Ctrl+1 … Ctrl+9** and **Ctrl+0** switch tabs. **Help** in the footer (or **F1**) opens this wiki.
+
+When a newer release is out, the footer shows **Update: vX.Y.Z**, a link to its release page (see [[Settings and themes|Settings-and-themes]]).
 
 ## Guides
 
