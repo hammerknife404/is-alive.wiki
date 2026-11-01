@@ -6,18 +6,18 @@
 
 | Tab | What it does |
 |---|---|
-| [[Ping|Ping]] | ICMP or TCP ping with a live latency graph, loss and min/avg/max |
-| [[Port Check|Port-Check]] | TCP port scan: lists, ranges and presets, with service names |
-| [[Traceroute|Traceroute]] | Every router to a host, three probes per hop |
-| [[Subnet Sweep|Subnet-Sweep]] | Live hosts on a subnet, with names, MACs, vendors and an Inventory for /mapnetwork |
-| [[DNS Lookup|DNS-Lookup]] | Any record type from any resolver, or every resolver compared |
-| [[Advanced|Advanced]] | Mail and domain health: MX, SPF, DMARC, DKIM, SMTP, blacklists, DNSSEC and more |
-| [[Config Export|Config-Export]] | UniFi, SonicWall and Meraki configs to sanitized JSON, offline; /mapnetwork maps back in |
-| [[Map|Map]] | The network drawn from the sweep, configs or a /mapnetwork map, with findings |
-| [[Notes|Notes]] | Markdown notes for the visit, with redaction |
-| [[Speed Test|Speed-Test]] | Throughput, latency, jitter and loss under load, bufferbloat grade and VoIP MOS |
-| [[Subnet Calc|Subnet-Calc]] | IPv4 and IPv6 subnet calculator: details, address check, split, ranges to CIDR |
-| [[Results|Results]] | Every finished run, with Filter and Export to CSV, JSON, Markdown or HTML |
+| [Ping](Ping) | ICMP or TCP ping with a live latency graph, loss and min/avg/max |
+| [Port Check](Port-Check) | TCP port scan: lists, ranges and presets, with service names |
+| [Traceroute](Traceroute) | Every router to a host, three probes per hop |
+| [Subnet Sweep](Subnet-Sweep) | Live hosts on a subnet, with names, MACs, vendors and an Inventory for /mapnetwork |
+| [DNS Lookup](DNS-Lookup) | Any record type from any resolver, or every resolver compared |
+| [Advanced](Advanced) | Mail and domain health: MX, SPF, DMARC, DKIM, SMTP, blacklists, DNSSEC and more |
+| [Config Export](Config-Export) | UniFi, SonicWall and Meraki configs to sanitized JSON, offline; /mapnetwork maps back in |
+| [Map](Map) | The network drawn from the sweep, configs or a /mapnetwork map, with findings |
+| [Notes](Notes) | Markdown notes for the visit, with redaction |
+| [Speed Test](Speed-Test) | Throughput, latency, jitter and loss under load, bufferbloat grade and VoIP MOS |
+| [Subnet Calc](Subnet-Calc) | IPv4 and IPv6 subnet calculator: details, address check, split, ranges to CIDR |
+| [Results](Results) | Every finished run, with Filter and Export to CSV, JSON, Markdown or HTML |
 
 Every tab is laid out the same way: inputs on the toolbar, a status row with **Copy** and **Save…**, and a short explanation before the first run. **Ctrl+1 … Ctrl+9** and **Ctrl+0** switch tabs.
 
