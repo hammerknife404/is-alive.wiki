@@ -1,4 +1,4 @@
-**Settings:** click **is-alive** at the top left. It holds the theme, the Miami backdrop, the **Network** options, the Map's accuracy note, keyboard and mouse tips, and the folder where settings and notes are kept.
+**Settings:** click **is-alive** at the top left. It holds the theme, the Miami backdrop, the **Network** options, the Map's accuracy note, keyboard and mouse tips, and the folder where settings and notes are kept. **Help wiki** at its top right opens this wiki.
 
 **Network:**
 - **Look up the public IP on start** (on by default): one DNS query to OpenDNS when the app opens, for the WAN address in the footer. Off, it's looked up only on **Refresh** or a full scan.
