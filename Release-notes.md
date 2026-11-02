@@ -2,6 +2,7 @@ Every release, newest first. Each GitHub release has the Windows `.exe`, the Lin
 
 | Release | Date | Highlights |
 |---|---|---|
+| [v0.24.2](https://github.com/hammerknife404/is-alive/releases/tag/v0.24.2) | 2026-11-02 | links open in the browser (they never did); the Windows .exe needs no Visual C++ Redistributable, with version info and a manifest; right-click menus in Notes and every text box; copies kept out of clipboard history |
 | [v0.24.1](https://github.com/hammerknife404/is-alive/releases/tag/v0.24.1) | 2026-11-01 | Help (footer, Settings, F1) opens the wiki; follow-along guide current; first release the update check can find |
 | [v0.24.0](https://github.com/hammerknife404/is-alive/releases/tag/v0.24.0) | 2026-11-01 | PolyForm Internal Use license; readable zoomed-out maps; example maps; Cluster wraps wide maps; select uplinks, path to WAN and children; selections light only what joins them; Claude Skills in the bundle; WAN lookup and update check on start |
 | [v0.23.0](https://github.com/hammerknife404/is-alive/releases/tag/v0.23.0) | 2026-11-01 | the card panel keeps the Map's zoom; overview cards are tiles; tests for Sweep, Export, Bundle and Calc; CI screenshots |

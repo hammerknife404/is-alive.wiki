@@ -1,4 +1,4 @@
-**is-alive** is a native network tester for site visits, written in Rust: one portable `.exe` on Windows, one `.AppImage` on Linux, no installer and no admin rights. It pings, scans, traces, sweeps, checks DNS and mail health, tests speed for VoIP, reads UniFi, SonicWall and Meraki configs offline, draws the network, keeps the visit's notes, and bundles it all for Claude's `/unifidump` and `/mapnetwork` skills.
+**is-alive** is a native network tester for site visits, written in Rust: one portable `.exe` on Windows, one `.AppImage` on Linux, no installer and no admin rights (the `.exe` carries its C runtime from 0.24.2, so a fresh Windows needs nothing else installed). It pings, scans, traces, sweeps, checks DNS and mail health, tests speed for VoIP, reads UniFi, SonicWall and Meraki configs offline, draws the network, keeps the visit's notes, and bundles it all for Claude's `/unifidump` and `/mapnetwork` skills.
 
 **Download:** [latest release](https://github.com/hammerknife404/is-alive/releases/latest) · **Attending a demo?** [Follow-along guide](https://github.com/hammerknife404/is-alive/blob/main/FOLLOW-ALONG.md)
 
