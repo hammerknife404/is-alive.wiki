@@ -24,7 +24,7 @@ python3 scripts/demo-map.py demo.dc.html
 IS_ALIVE_SHOTS=shots ./is-alive demo.dc.html
 ```
 
-`IS_ALIVE_SHOTS_SELECT=<card id>` picks the card selected for the Map panel shot, and `IS_ALIVE_SHOTS_CLIENTS=some` (or `all`) starts the Map with clients shown. On a pull request that touches `src/`, the **screenshots** workflow runs the tour in Dark and Light and attaches the images as an artifact.
+`IS_ALIVE_SHOTS_SELECT=<card id>` picks the card selected for the Map inspector shot, and `IS_ALIVE_SHOTS_CLIENTS=some` (or `all`) starts the Map with clients shown. On a pull request that touches `src/`, the **screenshots** workflow runs the tour in Dark and Light and attaches the images as an artifact.
 
 ## Linux AppImage
 
@@ -54,3 +54,8 @@ On other platforms (macOS etc.) ICMP falls back to the system `ping` command (de
 | **build** | every push and PR | fmt (Windows), clippy `-D warnings`, tests, the Windows `.exe` and Linux `.AppImage` as artifacts; on `main` with a new version, the release |
 | **screenshots** | PRs touching `src/` | the screenshot tour in Dark and Light from the demo map, as an artifact |
 | **weekly** | Mondays, by hand, and PRs touching `Cargo.*` | `cargo audit` (fails on a vulnerability), and a probe of every Speed Test preset server (`cargo test -- --ignored presets_answer`) |
+| **wiki** | pushes to `main` and PRs touching `docs/wiki/` | publishes this wiki (below); a PR runs it all but the push |
+
+## This wiki
+
+These pages live in the repository, in [`docs/wiki/`](https://github.com/hammerknife404/is-alive/tree/main/docs/wiki), and change in the same pull request as what they describe. Merging to `main` publishes them: the **wiki** workflow merges what changed since the last sync into the wiki page by page, so an edit made here on GitHub is kept. Where both changed the same lines the run fails and writes nothing; bring the wiki's version into `docs/wiki/` and run it again. Each published commit names the repository commit it came from (`Synced-From:`).

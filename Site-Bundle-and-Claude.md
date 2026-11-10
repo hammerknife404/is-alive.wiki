@@ -1,4 +1,4 @@
-**Site Bundle…** (top right, any tab) gathers what the other tabs have produced into one `<site>.bundle.zip` to attach in Claude:
+**Site Bundle…** (in the site menu, top left, any tab) gathers what the other tabs have produced into one `<site>.bundle.zip` to attach in Claude:
 
 | File | From | For |
 |---|---|---|
